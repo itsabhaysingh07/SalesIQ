@@ -1,0 +1,2 @@
+"""SalesIQ Streamlit dashboard package."""
+

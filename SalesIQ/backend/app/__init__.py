@@ -1,0 +1,2 @@
+"""SalesIQ FastAPI application package."""
+
